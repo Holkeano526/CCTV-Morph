@@ -1,0 +1,7 @@
+{
+  "name": "CCTV Morph",
+  "description": "Transform any photo into authentic-looking CCTV surveillance footage with grain, scanlines, timestamps, and security overlays.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
